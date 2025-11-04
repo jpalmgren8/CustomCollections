@@ -4,13 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a1653b05-0497-4b13-9b30-efc4b262f933" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+    <list default="true" id="a1653b05-0497-4b13-9b30-efc4b262f933" name="Changes" comment="Commit #1: 11/4/25&#10;&#10;* Worked on:&#10;- Setup structure of program&#10;- Made a fixed list generic class&#10;- Fixed list class (Attributes, constructor, and methods)">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/pluralsight/collection/FixedList.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/pluralsight/collection/FixedList.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/pluralsight/collection/MainApp.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/pluralsight/collection/MainApp.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -27,6 +24,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "jpalmgren8"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/jpalmgren8/CustomCollections",
+    "accountId": "1d7c4343-8abb-4aa4-9c98-cfe77e24f994"
+  }
+}]]></component>
   <component name="ProjectColorInfo"><![CDATA[{
   "associatedIndex": 1
 }]]></component>
@@ -38,6 +47,7 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "Application.MainApp.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "git-widget-placeholder": "main",
@@ -53,6 +63,19 @@
       <option name="presentableId" value="Default" />
       <updated>1762268742678</updated>
     </task>
+    <task id="LOCAL-00001" summary="Commit #1: 11/4/25&#10;&#10;* Worked on:&#10;- Setup structure of program&#10;- Made a fixed list generic class&#10;- Fixed list class (Attributes, constructor, and methods)">
+      <option name="closed" value="true" />
+      <created>1762269811467</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1762269811467</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Commit #1: 11/4/25&#10;&#10;* Worked on:&#10;- Setup structure of program&#10;- Made a fixed list generic class&#10;- Fixed list class (Attributes, constructor, and methods)" />
+    <option name="LAST_COMMIT_MESSAGE" value="Commit #1: 11/4/25&#10;&#10;* Worked on:&#10;- Setup structure of program&#10;- Made a fixed list generic class&#10;- Fixed list class (Attributes, constructor, and methods)" />
   </component>
 </project>
